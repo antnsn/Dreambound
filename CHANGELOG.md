@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Rage bar look**: pick **Painted** or **Flat** for the rage bar whatever the skin (**Look** on the Rage bar page). From LibBound.
 - **Clearcasting (Omen of Clarity)** (new **Procs** page): a painted seeing-orb while your next spell or ability is free, in combat too (drawn by the game). Or the plain icon with its time left; a sound if you like.
 
 ## 0.1.1 beta 1
