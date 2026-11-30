@@ -1,8 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.1.5
 
-- **Painted procs without stacks** (Clearcasting) show even when the game hands the picture over late: before, the game's icon stayed for good. From LibBound.
+- **Painted Clearcasting shows in game now**: Forever blocked part of its setup (a script hook on the game's aura button), so the game's own icon showed instead. From LibBound.
 - The **combo points** frame has its own position now: it shared one with the Camp Benefits card, so moving one moved both. Its place resets once.
 - **/dream procs** prints what the proc watches set up, for bug reports. From LibBound.
 

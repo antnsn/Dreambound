@@ -67,6 +67,12 @@ Dreambound is one of the Bound addons, one per class, built on the same core: Li
 
 ## Changelog
 <!-- changelog:start -->
+### 0.1.5
+
+- **Painted Clearcasting shows in game now**: Forever blocked part of its setup (a script hook on the game's aura button), so the game's own icon showed instead. From LibBound.
+- The **combo points** frame has its own position now: it shared one with the Camp Benefits card, so moving one moved both. Its place resets once.
+- **/dream procs** prints what the proc watches set up, for bug reports. From LibBound.
+
 ### 0.1.4
 
 - Option descriptions that wrap to a third line no longer run into the switch below. From LibBound.
