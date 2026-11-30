@@ -14,7 +14,7 @@ local function BuffPage(UI)
 		UI.DBToggle(p, third * 2, p.y, third, b.key .. "Keep", "When missing", nil, function() ns.UpdateBuffTimers() end)
 		p:Add(34)
 	end
-	p:Add(UI.Note(p, p.y, "Omen of Clarity is a Restoration talent. Gift of the Wild counts as Mark of the Wild."))
+	p:Add(UI.Note(p, p.y, "Gift of the Wild counts as Mark of the Wild. Omen of Clarity is passive: its Clearcasting is on the Procs page."))
 end
 
 local function ReagentPage(UI)

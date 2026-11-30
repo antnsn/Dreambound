@@ -2,7 +2,7 @@
 title: Buffs
 parent: Features
 nav_order: 1
-description: A card when Mark of the Wild, Thorns or Omen of Clarity is missing or running out. Click it to cast.
+description: A card when Mark of the Wild or Thorns is missing or running out. Click it to cast.
 ---
 
 # Buffs
@@ -11,13 +11,12 @@ Your long druid buffs, watched for you. When one runs low or drops off, a card s
 
 ## What it does
 
-Dreambound watches three buffs on you:
+Dreambound watches two buffs on you:
 
 | Buff | On by default | Group version that also counts |
 | --- | --- | --- |
 | Mark of the Wild | Yes | Gift of the Wild |
 | Thorns | Yes | |
-| Omen of Clarity | Yes | |
 
 For each one:
 
@@ -25,7 +24,9 @@ For each one:
 - **Gone.** When the buff is missing, the card shows **Missing: click to cast**, faded. Once, out of combat and while you are alive, a message says `Mark of the Wild is gone, rebuff`.
 - **Click to cast.** Out of combat, click the card and Dreambound casts the highest rank you know on yourself.
 - **Gift of the Wild counts.** A Gift of the Wild on you, from you or another druid, counts as Mark of the Wild, so the card doesn't ask you to overwrite it. The click always casts Mark of the Wild.
-- **Not learned, not shown.** A buff you don't know yet never shows a card or a warning. Omen of Clarity is a Restoration talent, so its card only appears once you have the talent.
+- **Not learned, not shown.** A buff you don't know yet never shows a card or a warning.
+
+Omen of Clarity is a passive talent on Forever: there is nothing to cast or keep up, so it has no card. Its **Clearcasting** proc shows on the [Procs page](clearcasting.html).
 
 The card goes away as soon as the buff is back.
 

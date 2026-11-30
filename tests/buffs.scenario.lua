@@ -26,8 +26,7 @@ else
 	wb.check(T.macroFor("Mark of the Wild"), "a click casts Mark of the Wild")
 	wb.expect("thorns card unless turned off", thorns, m ~= "off")
 	if m ~= "off" then wb.check(T.macroFor("Thorns"), "a click casts Thorns") end
-	wb.expect("omen of clarity only with the talent", omen, m == "talent")
-	if m == "talent" then wb.check(T.macroFor("Omen of Clarity"), "a click casts Omen of Clarity") end
+	wb.expect("Omen of Clarity is passive: never a card, with the talent too", omen, false)
 	if m == "rank" then
 		wb.check(T.macroFor("Mark of the Wild (Rank 2)"), "a click casts the best Mark of the Wild known")
 		wb.check(T.macroFor("Thorns (Rank 2)"), "and the best Thorns known")

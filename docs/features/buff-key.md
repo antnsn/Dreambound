@@ -13,7 +13,7 @@ Press one key, out of combat, and Dreambound casts the next buff that is needed:
 
 - Each press casts **one** spell: the next thing that is needed.
 - The order is always the same:
-  1. **The top card.** If a [buff card](buffs.html) is offering a cast (a buff with 2 minutes or less left, or a missing buff with **When missing** on), the key casts that, the same as clicking the card. With several cards up, the order is Mark of the Wild, Thorns, Omen of Clarity.
+  1. **The top card.** If a [buff card](buffs.html) is offering a cast (a buff with 2 minutes or less left, or a missing buff with **When missing** on), the key casts that, the same as clicking the card. With several cards up, the order is Mark of the Wild, then Thorns.
   2. **Mark of the Wild** on the next group member in range who is missing it.
 - Thorns stays on you. The key never casts it on the group.
 - It works in a party and in a raid. You are covered by the cards, so the group step skips you.

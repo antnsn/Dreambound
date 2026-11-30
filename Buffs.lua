@@ -1,4 +1,5 @@
--- Self-buff cards (LibBound buff timers): Mark of the Wild, Thorns and Omen of Clarity (talent).
+-- Self-buff cards (LibBound buff timers): Mark of the Wild and Thorns. Omen of Clarity is a passive
+-- talent on Forever (nothing to cast or keep up): its Clearcasting proc is in Procs.lua.
 -- Gift of the Wild on you counts as Mark of the Wild. Click a card to cast (out of combat).
 -- Nothing shows while the spell isn't learned.
 local _, ns = ...
@@ -13,8 +14,6 @@ local BUFFS = {
 		list = D.markOfTheWild, group = D.giftOfTheWild, groupName = "Gift of the Wild", party = true,
 		levels = { 1, 10, 20, 30, 40, 50, 60 } }, -- each rank's spell level (Classic)
 	{ key = "thorns", frame = "DreamboundThornsFrame", label = "Thorns", icon = 136104, list = D.thorns },
-	{ key = "omenOfClarity", frame = "DreamboundOmenOfClarityFrame", label = "Omen of Clarity", icon = 136017,
-		list = D.omenOfClarity },
 }
 ns.BUFFS = BUFFS
 

@@ -24,7 +24,6 @@ The texts:
 | --- | --- |
 | Mark of the Wild card | Mark of the Wild gives armor, all stats and resistances. Keep it on yourself and your group. Gift of the Wild counts. |
 | Thorns card | Thorns hurts anything that hits you in melee. Keep it up while you level or tank. |
-| Omen of Clarity card | Omen of Clarity (a talent) sometimes makes your next spell or ability free. Keep it up all the time. |
 | Reagents card | Gift of the Wild buffs your whole group at once and uses Wild Berries (rank 1) or Wild Thornroot (rank 2), sold by reagent vendors. Rebirth brings a dead player back to life, even in combat. Each rank uses its own seed (Maple, Stranglethorn, Ashwood, Hornbeam, Ironwood), sold by reagent vendors. |
 | Well-Rested card | Sleeping in a Cozy Sleeping Bag gives Well-Rested: more experience for a while. |
 | Well Fed card | Eating buff food gives Well Fed: better stats, and on Forever more experience too. |
