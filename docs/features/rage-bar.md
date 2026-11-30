@@ -18,7 +18,7 @@ In Bear Form, your rage in a bar of its own, near your character instead of up i
 - **When it shows.** In Bear Form, while you have rage and the whole time you are in combat. Turn on **Always show the bar** to keep it up while you are a bear.
 - **Horizontal or vertical.** Vertical stands the bar up with the claws at the bottom, and the fill grows upward.
 - **Your size and place.** Unlock the frames to drag the bar where you want it, and scroll on it to make it bigger or smaller.
-- **Skins.** In the Dream skin you get the painted bar. The Blizzard skin gives a plain bar with the game's bar texture, and the Flat skin a plain bar in flat colours.
+- **Skins.** In the Dream skin you get the painted bar. The Blizzard skin gives a plain bar with the game's bar texture, and the Flat skin a plain bar in flat colours. Want the painted bar in the Flat skin, or a flat bar in the Dream skin? Pick it under **Look** on the **Rage bar** page (after a reload).
 
 ## How to use it
 
@@ -33,6 +33,7 @@ In `/dream`, page **Rage bar**:
 | Setting | Default | What it does |
 | --- | --- | --- |
 | Show the rage bar | On | Turns the bar on or off. |
+| Look | As the skin | **Painted** or **Flat** whatever the skin. Applies after a reload (the page offers **Reload now**). |
 | Vertical | Off | Stands the bar up, filling from the bottom. |
 | Show the number | On | The rage points on the bar. |
 | Always show the bar | Off | Keeps the bar up in Bear Form out of combat with no rage too. |

@@ -30,7 +30,7 @@ Dreambound keeps your druid buffs up and your reagents stocked: a card when Mark
 ## Rage bar
 - **In Bear Form, your rage in a bar of its own**, with the number on it and a glow at full rage.
 - **Horizontal or vertical**, movable and resizable like the cards.
-- Painted in the Dream skin; a plain bar in the Blizzard and Flat skins.
+- **Painted or flat**: painted in the Dream skin, plain in Blizzard and Flat, or pick Painted or Flat whatever the skin.
 
 ## Travel
 - **Press Escape**: beside the game menu you get Teleport: Moonglade, Travel Form, Aquatic Form and your Hearthstone.
