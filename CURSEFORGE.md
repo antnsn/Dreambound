@@ -67,6 +67,10 @@ Dreambound is one of the Bound addons, one per class, built on the same core: Li
 
 ## Changelog
 <!-- changelog:start -->
+### 0.1.2
+
+- **Hide buff cards while mounted** and **in cities and inns** (Skin page, General; both off by default): the buff cards and their warnings wait until you get off or leave town. From LibBound.
+
 ### 0.1.1
 
 - **Rage bar look**: pick **Painted** or **Flat** for the rage bar whatever the skin (**Look** on the Rage bar page). From LibBound.
