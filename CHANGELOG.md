@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- **Omen of Clarity is passive on Forever**: the card asking you to cast it and keep it up is gone (it showed "Missing" for every druid with the talent). Its **Clearcasting** proc stays on the Procs page, now with the right text: your next damage or healing spell or offensive ability is free; Wrath and spells that cost nothing don't use it up.
+
 ## 0.1.2
 
 - **Hide buff cards while mounted** and **in cities and inns** (Skin page, General; both off by default): the buff cards and their warnings wait until you get off or leave town. From LibBound.

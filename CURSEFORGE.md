@@ -1,17 +1,17 @@
 <!-- summary (CurseForge "Summary" field, at most 256 characters):
-Druid helper for WoW: Forever: one-click cards when Mark of the Wild, Thorns or Omen of Clarity is missing or ending, reagent and Rebirth seed warnings, combo points in Cat Form, a rage bar in Bear Form, and Moonglade and forms beside the Escape menu.
+Druid helper for WoW: Forever: one-click cards when Mark of the Wild or Thorns is missing or ending, a Clearcasting alert, reagent and Rebirth seed warnings, combo points in Cat Form, a rage bar in Bear Form, and Moonglade and forms beside the Escape menu.
 -->
 
 # Dreambound
 
 **The druid helper for World of Warcraft: Forever: your buffs and reagents, explained.**
 
-Dreambound keeps your druid buffs up and your reagents stocked: a card when Mark of the Wild, Thorns or Omen of Clarity is missing or running out, and a warning before your Gift of the Wild reagents or Rebirth seeds run out.
+Dreambound keeps your druid buffs up and your reagents stocked: a card when Mark of the Wild or Thorns is missing or running out, Clearcasting shown in combat, and a warning before your Gift of the Wild reagents or Rebirth seeds run out.
 
 **Full guide:** https://antnsn.github.io/Dreambound/
 
 ## Buffs
-- **Mark of the Wild, Thorns** and **Omen of Clarity** (talent): a card when one is missing or about to run out. Click it to cast.
+- **Mark of the Wild** and **Thorns**: a card when one is missing or about to run out. Click it to cast.
 - **Gift of the Wild** counts as Mark of the Wild, so you don't overwrite it.
 
 ## Reagents
@@ -37,7 +37,7 @@ Dreambound keeps your druid buffs up and your reagents stocked: a card when Mark
 
 ## Also in it
 - **Riding or in town**: buff cards can wait while you're mounted or in a city or inn (Skin page, off by default).
-- **Clearcasting (Omen of Clarity)**: a painted seeing-orb while your next spell or ability is free, in combat too. Procs page, sound optional.
+- **Clearcasting (Omen of Clarity)**: a painted seeing-orb while your next damage or healing spell or offensive ability is free, in combat too. Procs page, sound optional.
 - **Buff key** (Extras page): out of combat, each press casts the next thing a card asks for, then Mark of the Wild on the next group member in range who is missing it.
 - **Well Rested and Well Fed**: a countdown before they run out, with a sound if you like.
 - **Camp Benefits**: a countdown before the campfire buff runs out, and which ticked camp features it lacks.
@@ -67,6 +67,10 @@ Dreambound is one of the Bound addons, one per class, built on the same core: Li
 
 ## Changelog
 <!-- changelog:start -->
+### 0.1.3
+
+- **Omen of Clarity is passive on Forever**: the card asking you to cast it and keep it up is gone (it showed "Missing" for every druid with the talent). Its **Clearcasting** proc stays on the Procs page, now with the right text: your next damage or healing spell or offensive ability is free; Wrath and spells that cost nothing don't use it up.
+
 ### 0.1.2
 
 - **Hide buff cards while mounted** and **in cities and inns** (Skin page, General; both off by default): the buff cards and their warnings wait until you get off or leave town. From LibBound.

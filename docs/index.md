@@ -18,13 +18,13 @@ The druid helper for World of Warcraft: Forever.
 
 ## Why Dreambound exists
 
-A druid keeps a few long buffs up: Mark of the Wild, Thorns, and Omen of Clarity if you have the talent. Each lasts long enough to forget. Gift of the Wild needs Wild Berries or Wild Thornroot, and Rebirth needs a seed, and both run out at the wrong moment.
+A druid keeps a few long buffs up: Mark of the Wild and Thorns. Each lasts long enough to forget. Gift of the Wild needs Wild Berries or Wild Thornroot, and Rebirth needs a seed, and both run out at the wrong moment.
 
 Dreambound watches all of that. It shows a card when a buff is missing or about to run out, and you click the card to cast it. It warns you before your berries, thornroot or seeds run out. One key buffs your group with Mark of the Wild. It only loads on druids.
 
 ## What it does
 
-- **Buff cards.** A card when Mark of the Wild, Thorns or Omen of Clarity is missing or running out. Click it to cast. Gift of the Wild counts as Mark of the Wild. [More](features/buffs.html)
+- **Buff cards.** A card when Mark of the Wild or Thorns is missing or running out. Click it to cast. Gift of the Wild counts as Mark of the Wild. [More](features/buffs.html)
 - **Buff key.** Out of combat, each press casts what a card asks for, then Mark of the Wild on the next group member in range who is missing it. [More](features/buff-key.html)
 - **Reagents.** A card when Wild Berries, Wild Thornroot or your Rebirth seeds run low. [More](features/reagents.html)
 - **Combo points.** In Cat Form, five claws, one lit for each combo point on your target, with a flash at 5. [More](features/combo-points.html)

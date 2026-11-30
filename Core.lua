@@ -11,7 +11,7 @@ ns.DATA = {
 	markOfTheWild = { 1126, 5232, 6756, 5234, 8907, 9884, 9885 },
 	giftOfTheWild = { 21849, 21850 },
 	thorns = { 467, 782, 1075, 8914, 9756, 9910 },
-	omenOfClarity = { 16864 },
+	omenOfClarity = { 16864 }, -- the passive talent (Procs.lua: Clearcasting shows only with it)
 	-- Rebirth ranks and the seed each one uses (same index)
 	rebirth = { 20484, 20739, 20742, 20747, 20748 },
 	seeds = { 17034, 17035, 17036, 17037, 17038 },
@@ -33,8 +33,7 @@ local defaults = {
 	wfPoint = { "CENTER", "UIParent", "CENTER", 0, 260 },
 }
 -- one block of settings per buff card: <key>, <key>Minutes, Sound, Icon, Keep and its place
-for _, t in ipairs({ { "markOfTheWild", -250, 200, true }, { "thorns", -250, 140, true },
-	{ "omenOfClarity", -250, 80, true } }) do
+for _, t in ipairs({ { "markOfTheWild", -250, 200, true }, { "thorns", -250, 140, true } }) do
 	local kv = { Timer(t[1], t[2], t[3], t[4]) }
 	for i = 1, #kv, 2 do defaults[kv[i]] = kv[i + 1] end
 end

@@ -7,7 +7,7 @@ description: Clearcasting shown while you have it, in combat too, drawn by the g
 
 # Clearcasting (Omen of Clarity)
 
-With **Omen of Clarity** up, your attacks and spells can give **Clearcasting**: your next spell or ability costs no mana, rage or energy. Dreambound shows it while you have it, **in combat too**.
+With the **Omen of Clarity** talent (passive), your spells and attacks can give **Clearcasting**: your next damage or healing spell or offensive ability costs no mana, rage or energy. Wrath and spells that cost nothing don't use it up. Dreambound shows it while you have it, **in combat too**.
 
 ## What it shows
 
@@ -17,8 +17,6 @@ With **Omen of Clarity** up, your attacks and spells can give **Clearcasting**: 
 
 Forever hides your buffs from addons in combat. Dreambound doesn't read the buff: it hands the game a frame, and the game draws the buff into it, the same way the default buff bar does.
 {: .note }
-
-The buff card for Omen of Clarity itself (on the Buffs page) is separate: it reminds you to cast it.
 
 Move it with `/dream unlock`.
 
