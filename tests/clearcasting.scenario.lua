@@ -14,7 +14,7 @@ wb.check(not w.pips, "a proc without stacks: no pips")
 if m == "talent" then
 	wb.check(wb.shown(name), "shown (the game puts the buff inside)")
 elseif m == "notalent" then
-	wb.check(not wb.shown(name), "no talent: hidden")
+	wb.check(wb.shown(name), "no talent check (its Forever ID is unknown): the frame is there, the game fills it only with the buff")
 elseif m == "unlock" then
 	wb.slash("/dream unlock")
 	wb.check(wb.shown(name) and w.sample:IsShown(), "unlocked: the sample to place it")
