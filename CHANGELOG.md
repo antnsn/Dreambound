@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- **Painted procs without stacks** (Clearcasting) show even when the game hands the picture over late: before, the game's icon stayed for good. From LibBound.
+- The **combo points** frame has its own position now: it shared one with the Camp Benefits card, so moving one moved both. Its place resets once.
+- **/dream procs** prints what the proc watches set up, for bug reports. From LibBound.
+
 ## 0.1.4
 
 - Option descriptions that wrap to a third line no longer run into the switch below. From LibBound.
