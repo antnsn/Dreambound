@@ -1,5 +1,5 @@
 -- Procs shown while you have them, in combat too (LibBound ProcWatch: drawn by the game).
--- Clearcasting (Omen of Clarity, a passive talent): your next damage or healing spell or offensive
+-- Clearcasting (Omen of Clarity, a passive ability learned at level 20): your next damage or healing spell or offensive
 -- ability costs no mana, rage or energy. Wrath and spells that cost nothing don't use it up.
 -- No talent check: the passive talent's spell ID on Forever is unknown (Classic's 16864 may not
 -- answer); the game only draws the buff when you have it.

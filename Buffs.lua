@@ -1,5 +1,5 @@
 -- Self-buff cards (LibBound buff timers): Mark of the Wild and Thorns. Omen of Clarity is a passive
--- talent on Forever (nothing to cast or keep up): its Clearcasting proc is in Procs.lua.
+-- ability on Forever, learned at level 20 (nothing to cast or keep up): its Clearcasting is in Procs.lua.
 -- Gift of the Wild on you counts as Mark of the Wild. Click a card to cast (out of combat).
 -- Nothing shows while the spell isn't learned.
 local _, ns = ...

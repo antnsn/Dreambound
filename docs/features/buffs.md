@@ -26,7 +26,7 @@ For each one:
 - **Gift of the Wild counts.** A Gift of the Wild on you, from you or another druid, counts as Mark of the Wild, so the card doesn't ask you to overwrite it. The click always casts Mark of the Wild.
 - **Not learned, not shown.** A buff you don't know yet never shows a card or a warning.
 
-Omen of Clarity is a passive talent on Forever: there is nothing to cast or keep up, so it has no card. Its **Clearcasting** proc shows on the [Procs page](clearcasting.html).
+Omen of Clarity is a passive ability on Forever, learned at level 20: there is nothing to cast or keep up, so it has no card. Its **Clearcasting** proc shows on the [Procs page](clearcasting.html).
 
 The card goes away as soon as the buff is back.
 

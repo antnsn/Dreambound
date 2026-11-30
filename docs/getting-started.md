@@ -39,7 +39,7 @@ The default skin, Dream, is green. See [Skins](features/skins.html).
 
 Play as usual. When one of your buffs has 2 minutes left, or is gone, a card shows up. Click it out of combat and Dreambound casts the buff on you. See [Buffs](features/buffs.html).
 
-A buff you haven't learned yet never shows a card. Omen of Clarity is a passive talent on Forever, so it has no card: its Clearcasting shows on the [Procs page](features/clearcasting.html).
+A buff you haven't learned yet never shows a card. Omen of Clarity is a passive ability on Forever (learned at level 20), so it has no card: its Clearcasting shows on the [Procs page](features/clearcasting.html).
 
 ## 4. Pick a buff key
 

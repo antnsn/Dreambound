@@ -11,7 +11,7 @@ ns.DATA = {
 	markOfTheWild = { 1126, 5232, 6756, 5234, 8907, 9884, 9885 },
 	giftOfTheWild = { 21849, 21850 },
 	thorns = { 467, 782, 1075, 8914, 9756, 9910 },
-	omenOfClarity = { 16864 }, -- the passive talent (Procs.lua: Clearcasting shows only with it)
+	omenOfClarity = { 16864 }, -- the passive ability (level 20); Classic's ID, not used for a check (Procs.lua)
 	-- Rebirth ranks and the seed each one uses (same index)
 	rebirth = { 20484, 20739, 20742, 20747, 20748 },
 	seeds = { 17034, 17035, 17036, 17037, 17038 },
