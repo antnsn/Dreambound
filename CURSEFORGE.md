@@ -36,6 +36,7 @@ Dreambound keeps your druid buffs up and your reagents stocked: a card when Mark
 - **Press Escape**: beside the game menu you get Teleport: Moonglade, Travel Form, Aquatic Form and your Hearthstone.
 
 ## Also in it
+- **Riding or in town**: buff cards can wait while you're mounted or in a city or inn (Skin page, off by default).
 - **Clearcasting (Omen of Clarity)**: a painted seeing-orb while your next spell or ability is free, in combat too. Procs page, sound optional.
 - **Buff key** (Extras page): out of combat, each press casts the next thing a card asks for, then Mark of the Wild on the next group member in range who is missing it.
 - **Well Rested and Well Fed**: a countdown before they run out, with a sound if you like.
