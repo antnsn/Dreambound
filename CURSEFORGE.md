@@ -67,6 +67,12 @@ Dreambound is one of the Bound addons, one per class, built on the same core: Li
 
 ## Changelog
 <!-- changelog:start -->
+### 0.1.4
+
+- Option descriptions that wrap to a third line no longer run into the switch below. From LibBound.
+- **Clearcasting** shows without checking for the Omen of Clarity talent first: the talent's spell ID on Forever may differ from Classic's, which hid the frame. The game only shows it while you have Clearcasting.
+- Shorter Clearcasting description on the Procs page.
+
 ### 0.1.3
 
 - **Omen of Clarity is passive on Forever**: the card asking you to cast it and keep it up is gone (it showed "Missing" for every druid with the talent). Its **Clearcasting** proc stays on the Procs page, now with the right text: your next damage or healing spell or offensive ability is free; Wrath and spells that cost nothing don't use it up.
