@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.4
 
 - Option descriptions that wrap to a third line no longer run into the switch below. From LibBound.
 - **Clearcasting** shows without checking for the Omen of Clarity talent first: the talent's spell ID on Forever may differ from Classic's, which hid the frame. The game only shows it while you have Clearcasting.
