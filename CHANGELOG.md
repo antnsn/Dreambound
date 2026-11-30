@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Omen of Clarity is called what it is on Forever: a passive ability learned at level 20, not a talent (Procs page text and the guide).
+
 ## 0.1.5
 
 - **Painted Clearcasting shows in game now**: Forever blocked part of its setup (a script hook on the game's aura button), so the game's own icon showed instead. From LibBound.

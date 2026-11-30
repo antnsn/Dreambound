@@ -7,7 +7,7 @@ description: Clearcasting shown while you have it, in combat too, drawn by the g
 
 # Clearcasting (Omen of Clarity)
 
-With the **Omen of Clarity** talent (passive), your spells and attacks can give **Clearcasting**: your next damage or healing spell or offensive ability costs no mana, rage or energy. Wrath and spells that cost nothing don't use it up. Dreambound shows it while you have it, **in combat too**.
+With **Omen of Clarity** (passive, learned at level 20), your spells and attacks can give **Clearcasting**: your next damage or healing spell or offensive ability costs no mana, rage or energy. Wrath and spells that cost nothing don't use it up. Dreambound shows it while you have it, **in combat too**.
 
 ## What it shows
 
