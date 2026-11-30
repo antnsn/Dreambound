@@ -10,6 +10,7 @@ description: Every part of Dreambound, one page each.
 Dreambound does a few small druid jobs for you. Each page below covers one of them: what it does, how to use it, the settings in the `/dream` window, and the things that surprise people. New to the addon? Start with the [buff cards](buffs.html). They do most of the work.
 
 - [Buffs](buffs.html): a card when Mark of the Wild, Thorns or Omen of Clarity is missing or running out. Click to cast.
+- [Clearcasting](clearcasting.html): Omen of Clarity's free spell or ability, in combat too, drawn by the game.
 - [Buff key](buff-key.html): one key that casts what a card asks for, then Mark of the Wild on the next group member who needs it.
 - [Reagents](reagents.html): a card when Wild Berries, Wild Thornroot or Rebirth seeds run low.
 - [Combo points](combo-points.html): in Cat Form, five claws, one lit for each combo point on your target, with a flash at 5.
