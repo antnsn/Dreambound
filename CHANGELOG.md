@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Right-click a card to dismiss it** until it is fixed: it stays away through a fight or a ride, and comes back the next time it is needed. A right-click never casts. From LibBound 62.
 - Omen of Clarity is called what it is on Forever: a passive ability learned at level 20, not a talent (Procs page text and the guide).
 
 ## 0.1.5
