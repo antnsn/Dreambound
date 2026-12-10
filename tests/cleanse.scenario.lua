@@ -25,11 +25,11 @@ end
 local row = wb.frame("DreamboundCleanseRow1")
 wb.check(row ~= nil and row.data ~= nil, "the afflicted member gets a row")
 wb.expect("on them", row:GetAttribute("unit"), "party1")
-wb.expect("left click: Remove Curse", row:GetAttribute("spell1"), "Remove Curse")
+wb.expect("left click: Remove Curse", row:GetAttribute("lb-spell1"), "Remove Curse")
 if m == "first" then
-	wb.expect("as a spell", row:GetAttribute("type1"), "spell")
+	wb.expect("as a macro", row:GetAttribute("type1"), "macro")
 elseif m == "second" or m == "abolish" then
-	wb.expect("right click: the Cure Poison", row:GetAttribute("spell2"), m == "abolish" and "Abolish Poison" or "Cure Poison")
+	wb.expect("right click: the Cure Poison", row:GetAttribute("lb-spell2"), m == "abolish" and "Abolish Poison" or "Cure Poison")
 	wb.check(row.data.names[1]:find("right%-click") ~= nil, "the tooltip says right-click: " .. row.data.names[1])
 elseif m == "keys" then
 	wb.ns.db.clKey, wb.ns.db.clKey2 = "F", "G"
