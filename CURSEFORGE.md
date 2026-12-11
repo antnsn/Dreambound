@@ -36,6 +36,7 @@ Dreambound keeps your druid buffs up and your reagents stocked: a card when Mark
 - **Press Escape**: beside the game menu you get Teleport: Moonglade, Travel Form, Aquatic Form and your Hearthstone.
 
 ## Also in it
+- **DoT timers** (DoTs page): your DoTs and Faerie Fire on the target as bars or a timeline, drawn by the game so they keep running in dungeons.
 - **Dismiss a card**: right-click it, and it stays away until the problem is fixed.
 - **Riding or in town**: buff cards can wait while you're mounted or in a city or inn (Skin page, off by default).
 - **Clearcasting (Omen of Clarity)**: a painted seeing-orb while your next damage or healing spell or offensive ability is free, in combat too. Procs page, sound optional.
