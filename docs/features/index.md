@@ -21,3 +21,4 @@ Dreambound does a few small druid jobs for you. Each page below covers one of th
 - [Frames and minimap](frames-and-minimap.html): moving and resizing frames, the grid, and the minimap button.
 - [Cure](cure.html): a grid of your group that lights up when someone has Curse or Poison you can remove.
 - [Skins](skins.html): Dream, classic Blizzard or flat.
+- [DoT timers](dots.html): your DoTs and Faerie Fire on the target with the time left, as bars or a timeline.
