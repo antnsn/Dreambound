@@ -22,3 +22,4 @@ Dreambound does a few small druid jobs for you. Each page below covers one of th
 - [Cure](cure.html): a grid of your group that lights up when someone has Curse or Poison you can remove.
 - [Skins](skins.html): Dream, classic Blizzard or flat.
 - [DoT timers](dots.html): your DoTs and Faerie Fire on the target with the time left, as bars.
+- [Stats](stats.html): the stats your spec gears for, in a panel beside the character sheet.
