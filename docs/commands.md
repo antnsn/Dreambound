@@ -31,6 +31,7 @@ Everything in Dreambound can be set in the options window (`/dream`). These chat
 | `/dream grid` | Turns snapping to the grid on or off. |
 | `/dream grid 30` | Sets the grid size (4 to 100) and turns snapping on. |
 | `/dream minimap` | Shows or hides the minimap button. |
+| `/dream stats` | Shows or hides the [stats panel](features/stats.html) beside the character sheet. |
 
 ## Tooltips
 
