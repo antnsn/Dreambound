@@ -30,7 +30,7 @@ Dreambound keeps your druid buffs up and your reagents stocked: a card when Mark
 ## Rage bar
 - **In Bear Form, your rage in a bar of its own**, with the number on it and a glow at full rage.
 - **Horizontal or vertical**, movable and resizable like the cards.
-- **Painted or flat**: painted in the Dream skin, plain in Blizzard and Flat, or pick Painted or Flat whatever the skin.
+- **Painted or flat**: painted in the Dream skin, plain in Blizzard and Flat (20 thick, with a glow at the fill's end), or pick Painted or Flat whatever the skin.
 
 ## Travel
 - **Press Escape**: beside the game menu you get Teleport: Moonglade, Travel Form, Aquatic Form and your Hearthstone.
@@ -70,6 +70,16 @@ Dreambound is one of the Bound addons, one per class, built on the same core: Li
 
 ## Changelog
 <!-- changelog:start -->
+### 0.3.0
+
+- **The bear's rage bar in the Blizzard and Flat skins: inside its box, wider, with a glow.** The line at the fill's end no longer sticks out of the bar. The bar is 20 thick instead of 14, so "100" fits on it upright, in a new red (#BC4733), and the fill ends in a bright edge with a soft glow. The glow at full rage is a bright edge inside the bar. The painted bar is as it was. From LibBound 95.
+- **Stats beside the character sheet** (new **Stats** page): a panel on the right of the character sheet with the stats your spec gears for (Balance, Cat, Bear and Restoration each have their own). It picks the spec from your talent points; on the page you can pick another, and tick any row on or off. Hit reads `5.0% / 8%`: what you have and the cap, green once you reach it (the caps are settings). The first switch on the page, or `/dream stats`, turns the whole panel off. From LibBound 94.
+- **Your DoTs and Faerie Fire on the target, with timers** (**DoTs** page): a bar per debuff. The game draws the timers, so they keep running in dungeon fights where addons can't read the target's debuffs. A debuff you haven't put on shows dim; the last 3 seconds pulse. From LibBound 81-82.
+- **Every mob you DoT, in a frame of its own.** Like DoTimer: a block per mob with a timer per DoT, your target framed, and a mob's raid mark and "focus" next to its name. Where Forever hides which mob is which (dungeons), it follows mobs by their nameplates: turn on enemy nameplates (V). `/dream dots` says for each DoT cast whether it was listed and why. Move it with the other frames; turn it off on the **DoTs** page. From LibBound 92-93.
+- **A right-click doesn't minimize the DoT frames** unless you turn on **Can be minimized** on the **DoTs** page (off by default). From LibBound 93.
+- **A tidier DoTs page.** The switch per debuff sits two to a row, only for debuffs you know. From LibBound 93.
+- **Options pages fit.** The Camp page's Enchanted Lute switch fits on one line, and the Rage bar page's note is no longer cut off. From LibBound 93.
+
 ### 0.2.0
 
 - **The cure frame's background and border can be turned off** (option **Background and border**). The class outlines are thicker and the cells sit further apart. From LibBound 76.
