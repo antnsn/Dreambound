@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0
 
 - **The bear's rage bar in the Blizzard and Flat skins: inside its box, wider, with a glow.** The line at the fill's end no longer sticks out of the bar. The bar is 20 thick instead of 14, so "100" fits on it upright, in a new red (#BC4733), and the fill ends in a bright edge with a soft glow. The glow at full rage is a bright edge inside the bar. The painted bar is as it was. From LibBound 95.
 - **Stats beside the character sheet** (new **Stats** page): a panel on the right of the character sheet with the stats your spec gears for (Balance, Cat, Bear and Restoration each have their own). It picks the spec from your talent points; on the page you can pick another, and tick any row on or off. Hit reads `5.0% / 8%`: what you have and the cap, green once you reach it (the caps are settings). The first switch on the page, or `/dream stats`, turns the whole panel off. From LibBound 94.
