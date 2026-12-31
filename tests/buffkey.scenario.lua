@@ -58,6 +58,10 @@ elseif m == "combat" then
 	wb.expect("in combat the key casts your buffs in turn", key:GetAttribute("macrotext"),
 		"/castsequence [@player,noform] reset=combat Mark of the Wild, Thorns") -- never in a form
 	wb.expect("as a macro", key:GetAttribute("type"), "macro")
+	wb.form(1) -- a bear, mid-fight
+	wb.expect("in a form a press casts nothing, so you stay a bear", wb.press(key), nil)
+	wb.form(0)
+	wb.expect("out of it the first buff", wb.press(key), "Mark of the Wild")
 	wb.combat(false)
 	wb.advance(1)
 	wb.expect("after the fight it is the group's buff again", key:GetAttribute("macrotext"), macro)
