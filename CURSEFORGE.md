@@ -40,7 +40,7 @@ Dreambound keeps your druid buffs up and your reagents stocked: a card when Mark
 - **Dismiss a card**: right-click it, and it stays away until the problem is fixed.
 - **Riding or in town**: buff cards can wait while you're mounted or in a city or inn (Skin page, off by default).
 - **Clearcasting (Omen of Clarity)**: a painted seeing-orb while your next damage or healing spell or offensive ability is free, in combat too. Procs page, sound optional.
-- **Buff key** (Extras page): out of combat, each press casts the next thing a card asks for, then Mark of the Wild on the next group member in range who is missing it.
+- **Buff key** (Extras page): out of combat, each press casts the next thing a card asks for, then Mark of the Wild on the next group member in range who is missing it. In combat it casts Mark of the Wild and Thorns on you, one per press (not in a form).
 - **Well Rested and Well Fed**: a countdown before they run out, with a sound if you like.
 - **Camp Benefits**: a countdown before the campfire buff runs out, and which ticked camp features it lacks.
 - **Stats** (Stats page): the stats your spec gears for in a panel beside the character sheet, hit shown as `5.0% / 8%` against the cap. Tick the rows you want, or turn it off.

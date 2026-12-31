@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Buff key in combat.** In a fight the key did nothing. Now each press casts Mark of the Wild and Thorns on you, one per press. The card goes away when the cast lands. From LibBound 97.
+
 ## 0.3.0
 
 - **The bear's rage bar in the Blizzard and Flat skins: inside its box, wider, with a glow.** The line at the fill's end no longer sticks out of the bar. The bar is 20 thick instead of 14, so "100" fits on it upright, in a new red (#BC4733), and the fill ends in a bright edge with a soft glow. The glow at full rage is a bright edge inside the bar. The painted bar is as it was. From LibBound 95.

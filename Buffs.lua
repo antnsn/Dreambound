@@ -12,8 +12,9 @@ local function BuffName(list, english) return ns.SpellName(list[1]) or english e
 local BUFFS = {
 	{ key = "markOfTheWild", frame = "DreamboundMarkOfTheWildFrame", label = "Mark of the Wild", icon = 136078,
 		list = D.markOfTheWild, group = D.giftOfTheWild, groupName = "Gift of the Wild", party = true,
-		levels = { 1, 10, 20, 30, 40, 50, 60 } }, -- each rank's spell level (Classic)
-	{ key = "thorns", frame = "DreamboundThornsFrame", label = "Thorns", icon = 136104, list = D.thorns },
+		levels = { 1, 10, 20, 30, 40, 50, 60 }, -- each rank's spell level (Classic)
+		duration = 3600 }, -- 1 hour on Forever
+	{ key = "thorns", frame = "DreamboundThornsFrame", label = "Thorns", icon = 136104, list = D.thorns, duration = 600 },
 }
 ns.BUFFS = BUFFS
 
@@ -30,10 +31,17 @@ for _, b in ipairs(BUFFS) do
 		names = function() return Names(b) end,
 		active = function() return ns.BestRank(b.list) ~= nil end,
 		cast = function() return Name(b.list) end,
+		-- in a fight the buff key casts these on you (LibBound 97): a cast right after a press counts
+		-- as up (both can also go on someone else, so no other cast does)
+		keyIDs = b.list, duration = b.duration,
 		explain = ns.Help[b.key],
 		goneText = "Missing: click to cast",
 	})
 end
+
+-- In combat the buff key casts these on you (LibBound 97), but never in a form: a press must not
+-- take a bear or a cat out of it.
+ns.buffKeyCombatIf = "noform"
 
 -- the buff key (LibBound) also gives Mark of the Wild to the group, on the next member in range
 -- missing it (Gift of the Wild counts), while its card is turned on. Thorns stays on you.
