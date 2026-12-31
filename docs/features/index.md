@@ -23,3 +23,4 @@ Dreambound does a few small druid jobs for you. Each page below covers one of th
 - [Skins](skins.html): Dream, classic Blizzard or flat.
 - [DoT timers](dots.html): your DoTs and Faerie Fire on the target with the time left, as bars.
 - [Stats](stats.html): the stats your spec gears for, in a panel beside the character sheet.
+- [Reminders](reminders.html): per buff, show its reminder always, only in a group, or not in a raid; and how early it warns.

@@ -20,7 +20,7 @@ Dreambound watches two buffs on you:
 
 For each one:
 
-- **Running out.** With 2 minutes left, a message shows in the middle of the screen and in chat, for example `Thorns: 2 min left`, and a card appears with a countdown.
+- **Running out.** With 2 minutes left (you can change the time on the [Reminders](reminders.html) page), a message shows in the middle of the screen and in chat, for example `Thorns: 2 min left`, and a card appears with a countdown.
 - **Gone.** When the buff is missing, the card shows **Missing: click to cast**, faded. Once, out of combat and while you are alive, a message says `Mark of the Wild is gone, rebuff`.
 - **Click to cast.** Out of combat, click the card and Dreambound casts the highest rank you know on yourself.
 - **Gift of the Wild counts.** A Gift of the Wild on you, from you or another druid, counts as Mark of the Wild, so the card doesn't ask you to overwrite it. The click always casts Mark of the Wild.
@@ -54,7 +54,7 @@ In `/dream`, page **Buffs**. Each buff has its own row with three switches:
 No. The game does not let addons cast for you in combat, so the click only works out of combat. The card stays visible, so you know what to do after the fight.
 
 **Can I change the 2 minutes?**
-Not for the druid buffs. The time is fixed at 2 minutes. Well-Rested and Well Fed have a slider (see [Well-Rested and Well Fed](well-rested-and-well-fed.html)).
+Yes: the page **Reminders** has a slider per buff, from 30 seconds to 5 minutes. See [Reminders](reminders.html).
 
 **Does the card cast Gift of the Wild?**
 No. The card always casts Mark of the Wild on you. Cast Gift of the Wild yourself; the [reagents card](reagents.html) tells you when its berries or thornroot run low.
