@@ -28,6 +28,7 @@ for _, b in ipairs(BUFFS) do
 	ns.MakeBuffTimer({
 		key = b.key, point = b.key .. "Point", frameName = b.frame,
 		label = b.label, icon = b.icon,
+		warnTime = { min = 0.5, max = 5, step = 0.5 },
 		names = function() return Names(b) end,
 		active = function() return ns.BestRank(b.list) ~= nil end,
 		cast = function() return Name(b.list) end,
@@ -47,7 +48,7 @@ ns.buffKeyCombatIf = "noform"
 -- missing it (Gift of the Wild counts), while its card is turned on. Thorns stays on you.
 for _, b in ipairs(BUFFS) do
 	if b.party then
-		ns.groupBuffs[#ns.groupBuffs + 1] = { list = b.list, levels = b.levels,
+		ns.groupBuffs[#ns.groupBuffs + 1] = { list = b.list, levels = b.levels, key = b.key, -- its Show when choice (LibBound 98)
 			names = function() return Names(b) end,
 			enabled = function() return ns.db[b.key] ~= false end }
 	end
