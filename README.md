@@ -15,7 +15,7 @@ Full guide: https://antnsn.github.io/Dreambound/
 - **Rage bar**: in Bear Form, your rage in a bar of its own, horizontal or vertical.
 - **Travel**: press Escape, and beside the game menu you get Teleport: Moonglade, Travel Form,
   Aquatic Form and your Hearthstone.
-- **Buff key** (Extras page): out of combat, each press casts the next thing a card asks for, then Mark of the Wild on the next group member in range who is missing it.
+- **Buff key** (Extras page): out of combat, each press casts the next thing a card asks for, then Mark of the Wild on the next group member in range who is missing it. In combat it casts Mark of the Wild and Thorns on you, one per press (not in a form).
 - **Well-Rested and Well Fed** timers, plain-word explanations in tooltips, movable frames
   (`/dream unlock`), three skins (Dream, Blizzard, Flat).
 

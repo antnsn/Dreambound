@@ -54,11 +54,14 @@ elseif m == "combat" then
 	wb.join({ { unit = "party1", name = "Friend", classFile = "WARRIOR" } })
 	wb.combat(true)
 	wb.advance(2)
-	wb.expect("the macro doesn't change in combat", key:GetAttribute("macrotext"), macro)
-	wb.check(key:GetAttribute("type") ~= "macro", "and the key casts nothing in combat (a card's macro may have no [nocombat])")
+	-- in combat: your own buffs on you, one per press (LibBound 97)
+	wb.expect("in combat the key casts your buffs in turn", key:GetAttribute("macrotext"),
+		"/castsequence [@player,noform] reset=combat Mark of the Wild, Thorns") -- never in a form
+	wb.expect("as a macro", key:GetAttribute("type"), "macro")
 	wb.combat(false)
 	wb.advance(1)
-	wb.expect("it works again after the fight", key:GetAttribute("type"), "macro")
+	wb.expect("after the fight it is the group's buff again", key:GetAttribute("macrotext"), macro)
+	wb.expect("as a macro still", key:GetAttribute("type"), "macro")
 elseif m == "unreadable" then
 	wb.expect("a member whose buffs can't be read is skipped", macro, "/cast [nocombat,@party2] Mark of the Wild")
 end
