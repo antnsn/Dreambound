@@ -1,10 +1,11 @@
 # Changelog
 
-## Unreleased
+## 0.4.0
 
 - **Buff key in combat.** In a fight the key did nothing. Now each press casts Mark of the Wild and Thorns on you, one per press. The card goes away when the cast lands. From LibBound 97.
 - **Show when, per reminder** (new **Reminders** page): **Always** (default), **Only in a group** (party or raid) or **Hide in raid**. While it says no there is no card, no warning, and the buff key skips it. For Mark of the Wild, Thorns, Well-Rested, Well Fed and Camp Benefits. From LibBound 98.
 - **Warn with time left** (**Reminders** page): a slider for Mark of the Wild and Thorns, 0.5 (30 seconds) to 5 minutes. It was fixed at 2 min, which is still the default. From LibBound 98.
+- **Fix: the Cure frame as a list, in a fight.** Its rows tried to change their clicks in a fight, which Forever blocks. They now leave that alone until the fight is over. From LibBound 100.
 
 ## 0.3.0
 
